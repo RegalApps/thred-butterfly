@@ -574,12 +574,12 @@ export function startBlobScene(options: BlobSceneOptions = {}): BlobSceneHandle 
   const shredBump = createShredBumpMap()
 
   const wingColors = {
-    topLeft: new THREE.Color('#3ec8c8'),
-    bottomLeft: new THREE.Color('#5cc4b0'),
-    topRight: new THREE.Color('#b03a2a'),
-    bottomRight: new THREE.Color('#cc7a35'),
+    topLeft: new THREE.Color('#6dd8d8'),
+    bottomLeft: new THREE.Color('#7ed4c0'),
+    topRight: new THREE.Color('#d06050'),
+    bottomRight: new THREE.Color('#e0994a'),
   }
-  const bodyColor = new THREE.Color('#9a5528')
+  const bodyColor = new THREE.Color('#c87840')
 
   if (appearance.butterfly) {
     applyButterflyVertexColors(geom, surfaceState, wingColors, bodyColor)
